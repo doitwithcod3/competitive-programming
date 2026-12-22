@@ -1,1 +1,1 @@
-<h2>minimum-deletions-for-at-most-k-distinct-characters Notes</h2><hr>[ Time taken: 1m 35s ]
+<h2>minimum-deletions-for-at-most-k-distinct-characters Notes</h2><hr>[ Time taken: 44s ]
