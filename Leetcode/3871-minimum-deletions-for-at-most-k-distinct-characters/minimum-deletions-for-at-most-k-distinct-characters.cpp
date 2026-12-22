@@ -1,7 +1,6 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-        int n = s.size();
         vector<int> mp(26, 0);
         for (auto it : s) mp[it - 'a']++;
 
